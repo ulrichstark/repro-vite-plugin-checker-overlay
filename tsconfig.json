@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "jsx": "react-jsx",
+        "lib": ["esnext", "dom"],
+        "skipLibCheck": true,
+        "noUncheckedIndexedAccess": true,
+        "noEmit": true,
+        "paths": { "@/*": ["./src/*"] }
+    }
+}
